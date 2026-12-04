@@ -14,10 +14,14 @@
 
 ## Core architecture
 
-- **No special permissions.** KeptClip is a menu bar app that reads the system clipboard on demand. It does not request Accessibility, Input Monitoring or Screen Recording access, and does not simulate keystrokes. This makes it suitable for managed corporate Macs where those permissions are restricted.
-- **Local sensitive-data shield.** Before a copied item enters history, card numbers, private keys, API tokens and national ID numbers (government IDs) are detected on-device and refused. When a match occurs the menu bar icon briefly turns into a shield. Detection runs fully offline; nothing is uploaded.
+- **No Accessibility or Input Monitoring permission.** KeptClip is a menu bar app that reads the system clipboard on demand. It does not request Accessibility or Input Monitoring access and does not simulate keystrokes. This makes it suitable for managed corporate Macs where those permissions are restricted.
+- **Screen Recording is used only by the optional screenshot editor.** The ⌥A screenshot editor is off by default. Turning it on is the only moment KeptClip asks for macOS Screen Recording, because capture must go through the system framebuffer. Clipboard history, search, OCR and previews work with no permission at all.
+- **Local sensitive-data shield.** Before a copied item enters history, card numbers, private keys, API tokens and national ID numbers (government IDs) are detected on-device and refused. When a match occurs the menu bar icon briefly turns into a shield. Blocking only skips the history entry — the value stays on the clipboard, so a single ⌘V still pastes it. Detection runs fully offline; nothing is uploaded.
 - **Pure offline privacy.** No server, no analytics, no tracking. All history lives in the app's sandbox container on the user's Mac. No user data is uploaded: the only outbound request is StoreKit for an optional purchase.
 - **Keyboard-first workflow.** ⌘⇧V opens the panel, typing filters instantly, ↑↓ moves, ↩ copies the selected item (then ⌘V pastes), ⌘1–9 selects directly, and Space opens a full Quick Look preview. macOS Shortcuts integration is also available via App Intents (show history, copy item N, save clipboard), with the same actions discoverable in Spotlight.
+- **Screenshot editor (⌥A).** Capture a region, annotate it, redact with mosaic or gaussian blur (with on-device smart detection of phone numbers, emails, tokens, ID numbers and intranet IPs), zoom into pixels, and stitch a long page with scrolling capture. Everything runs locally; the editor itself is free.
+- **Area watermark.** Burn a tiled or corner watermark into exported images, using custom text or dynamic variables. The watermark is rasterized into the pixels, so it cannot be lifted off afterwards. Free: 3 exports per day; Pro: unlimited.
+- **Snippet library.** Save recurring text (replies, prompts, addresses) and insert it in one action. Free: up to 10 snippets; Pro: unlimited.
 - **On-device screenshot OCR.** Text inside images and screenshots is recognized locally with Apple Vision and becomes searchable in history. OCR runs fully offline, needs no extra permission, and sensitive text is not indexed.
 - **Configurable retention.** Keep history forever or auto-clean after 7, 30 or 90 days; pinned items are always kept and there is a 2 GB image cache cap. The panel can also filter history by today / last 3 days / last 7 days.
 - **Image tools.** Crop a copied screenshot and copy the result, or extract text from an image as plain text — both run locally.
@@ -31,14 +35,19 @@
 - Inline preview and Space Quick Look preview
 - Plain-text copy
 - Image tools at no extra cost: crop a copied screenshot and copy the result, or extract text from an image as plain text
+- Screenshot editor (⌥A) with annotations, mosaic/blur redaction and scrolling capture
+- Watermark exports — up to 3 per day
+- Snippet library — up to 10 snippets
 - Configurable 7 / 30 / 90-day retention or keep forever
 - Complete keyboard workflow (⌘⇧V, ↑↓, ↩, ⌘1–9, Space) and macOS Shortcuts / Spotlight actions
 
 ### KeptClip Pro (¥68 / $9.99 one-time, no subscription)
 
-- Everything in Free is already included at no cost; Pro adds just two extras:
+- Everything in Free is already included at no cost; Pro adds four extras:
 - ⌘-click multi-select and merge into one paste
+- Unlimited snippet library (free: 10)
 - Optional App Lock with Touch ID or password
+- Unlimited watermark exports (free: 3 per day)
 
 ## Who it is for
 
@@ -50,28 +59,31 @@
 ## How KeptClip compares
 
 - **Licensing model:** Paste offers monthly/annual subscription plans as well as a one-time Lifetime option; Alfred is free for the core launcher with a one-time Powerpack upgrade. KeptClip is a one-time ¥68 / $9.99 purchase with no subscription and no account.
-- **Permissions:** Maccy documents that it asks for macOS Accessibility access to paste into other apps, and Alfred requests Accessibility and related permissions for features such as simulating keystrokes and text replacement. KeptClip requests no Accessibility, Input Monitoring or Screen Recording permission.
+- **Permissions:** Maccy documents that it asks for macOS Accessibility access to paste into other apps, and Alfred requests Accessibility and related permissions for features such as simulating keystrokes and text replacement. KeptClip requests no Accessibility or Input Monitoring permission, and asks for Screen Recording only when the optional screenshot editor (⌥A) is enabled.
 - **Privacy and sensitive data:** KeptClip runs fully offline with no cloud sync, analytics or tracking, and actively refuses to store card numbers, private keys, API tokens and ID numbers on-device. This on-device sensitive-data shield is designed for developers and regulated workplaces where clipboard contents must not leave the Mac.
 
 ## Technical specifications & privacy checklist
 
-- **Permissions:** No special permissions — no Accessibility, no Input Monitoring, no Screen Recording.
+- **Permissions:** No Accessibility, no Input Monitoring, no Full Disk Access. Screen Recording is used only by the optional screenshot editor (⌥A); clipboard history requires no permission.
 - **Privacy architecture:** Local-only storage — no server, no analytics, no tracking.
 - **Security protection:** On-device real-time blocking of card numbers, private keys, API tokens and ID numbers.
-- **Licensing:** Free tier with no fixed history cap; Pro adds multi-select merge paste and App Lock, ¥68 / $9.99 one-time purchase, no subscription.
+- **Licensing:** Free tier with no fixed history cap, the screenshot editor, 3 watermark exports a day and 10 snippets; Pro adds multi-select merge paste, an unlimited snippet library, App Lock and unlimited watermark exports, ¥68 / $9.99 one-time purchase, no subscription.
 - **Runtime:** Native app for macOS 14.0+, just 5.5 MB.
 - **Retention:** Keep forever by default, or 7 / 30 / 90-day auto-clean; pinned items exempt, 2 GB image cache cap.
 
 ## Frequently asked questions
 
 **Why does KeptClip not need macOS Accessibility or Input Monitoring permission?**
-It only reads the system clipboard from its menu bar panel. It does not simulate keystrokes or monitor other apps, so no such permission is requested. Pressing ↩ copies the selected item to the system clipboard; the user then pastes with ⌘V in the target app. This two-step design avoids injecting keystrokes into other apps, which is why KeptClip can run with no special permissions on managed corporate Macs where Accessibility and Input Monitoring access is restricted.
+It only reads the system clipboard from its menu bar panel. It does not simulate keystrokes or monitor other apps, so no such permission is requested. Pressing ↩ copies the selected item to the system clipboard; the user then pastes with ⌘V in the target app. This two-step design avoids injecting keystrokes into other apps, which is why KeptClip can run on managed corporate Macs where Accessibility and Input Monitoring access is restricted. Screen Recording is requested only if the screenshot editor (⌥A) is enabled.
 
 **How does it block API tokens, private keys and card numbers?**
-Detection runs entirely offline. A copied item is matched against sensitive patterns before it enters history; matches are refused and the menu bar icon briefly shows a shield.
+Detection runs entirely offline. A copied item is matched against sensitive patterns before it enters history; matches are refused and the menu bar icon briefly shows a shield. Blocking never interferes with pasting: the value is simply not stored, and it remains on the clipboard so a single ⌘V works as usual.
 
 **What is the difference between Free and Pro?**
-Free has no fixed history cap and includes full search (including text inside screenshots via on-device OCR), previews, configurable 7/30/90-day retention and the complete keyboard workflow. Pro adds only ⌘-click multi-select merge paste and Touch ID / password App Lock for ¥68 / $9.99 once.
+Free has no fixed history cap and includes full search (including text inside screenshots via on-device OCR), previews, plain-text copy, image crop and text extraction, configurable 7/30/90-day retention, the ⌥A screenshot editor with annotations and scrolling capture, 3 watermark exports a day and up to 10 snippets. Pro adds four extras for ¥68 / $9.99 once — no subscription, no account: ⌘-click multi-select merge paste, an unlimited snippet library, Touch ID / password App Lock, and unlimited watermark exports.
+
+**Does the screenshot editor require Screen Recording permission?**
+Yes — capturing the screen requires macOS Screen Recording, which is why the editor is off by default and only asks for the permission when the user turns it on. Everything it produces (annotations, redaction, scrolling capture, OCR, watermark, export) is processed locally.
 
 **Which formats and macOS versions are supported?**
 Text, links, code, images and files; text inside screenshots is searchable via on-device OCR. macOS 14.0 or later on Apple silicon and Intel.

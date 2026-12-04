@@ -45,10 +45,13 @@
 <p>KeptClip refuses to store content that looks like a credit card number, private key, API token, or national ID number — even in the history, that's a risk. The menu bar icon briefly turns into a shield when this happens, and Settings → Privacy shows a count of skipped items.</p>
 
 <h2>What's the difference between Free and Pro?</h2>
-<p>Free has no item limit — full search, preview, OCR search, crop-and-copy, and the keyboard flow, all included. Pro (one-time purchase, no subscription) adds multi-select merge paste and app lock (Touch ID / password).</p>
+<p>Free has no item limit — full search, preview, OCR search, image crop and text extraction, the ⌥A screenshot editor (annotations, mosaic/blur redaction, scrolling capture), up to 3 watermark exports a day, up to 10 snippets, and the keyboard flow. Pro (one-time purchase, no subscription) adds four things: multi-select merge paste, an unlimited snippet library, App Lock (Touch ID / password) and unlimited watermark exports.</p>
 
 <h2>Does KeptClip require special permissions?</h2>
-<p>No. KeptClip works without Accessibility, Input Monitoring, or Full Disk Access. It reads the clipboard like any paste operation does, and nothing is ever uploaded.</p>
+<p>No. KeptClip works without Accessibility, Input Monitoring, or Full Disk Access. It reads the clipboard like any paste operation does, and nothing is ever uploaded. The optional screenshot editor (⌥A) is the only feature that asks for Screen Recording — enable it in Settings → Enable Screenshot; clipboard history needs no permission at all.</p>
+
+<h2>How do I take a screenshot?</h2>
+<p>Turn on Settings → Enable Screenshot and allow Screen Recording when macOS asks, then press <kbd>⌥A</kbd>. Drag a region, annotate it, mosaic or blur anything sensitive, then copy or export; scrolling capture stitches a long page. Everything is processed locally. On the free tier, watermark exports are limited to 3 per day.</p>
 
 <h2>How do I delete my data?</h2>
 <p>Delete single clips with <kbd>⌘⌫</kbd> or the hover ✕ button; clear everything in Settings → Storage. Deleting the app removes all data, since everything is stored locally.</p>
@@ -63,8 +66,9 @@
   <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Move selection</td></tr>
   <tr><td><kbd>↩</kbd></td><td>Copy and close panel</td></tr>
   <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>Copy the Nth item directly</td></tr>
-  <tr><td><kbd>Space</kbd></td><td>QuickLook preview (Pro)</td></tr>
-  <tr><td>Hold on an image row</td><td>Zoom in — scroll up/down for long screenshots, left/right for banners (Pro)</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>QuickLook preview</td></tr>
+  <tr><td><kbd>⌥A</kbd></td><td>Capture a screenshot (turn on Settings → Enable Screenshot first)</td></tr>
+  <tr><td>Hold on an image row</td><td>Zoom in — scroll up/down for long screenshots, left/right for banners</td></tr>
   <tr><td><kbd>⌘</kbd> + click</td><td>Multi-select several clips</td></tr>
   <tr><td><kbd>↩</kbd> (with selection)</td><td>Merge selected clips and copy (Pro)</td></tr>
   <tr><td><kbd>⌘P</kbd></td><td>Pin / unpin selected clip</td></tr>
@@ -93,10 +97,13 @@
 <p>KeptClip 会拒绝保存疑似银行卡号、私钥、API Token、身份证号的内容——这类信息留在历史里本身就是风险。命中时菜单栏图标会短暂变成盾牌，设置 → 隐私 中也会显示已跳过的条数。</p>
 
 <h2>免费版和 Pro 有什么区别？</h2>
-<p>免费版历史条数不设上限，搜索、内嵌预览、OCR 图片文字搜索等全部日常功能完整可用。Pro（一次性买断，无订阅）解锁多选合并粘贴与应用锁（触控 ID / 密码）两项效率与安全进阶能力。</p>
+<p>免费版历史条数不设上限，搜索、内嵌预览、OCR 图片文字搜索、图片裁剪与取字、⌥A 截图编辑器（标注、马赛克/模糊打码、滚动长截图）、每天 3 次水印导出、最多 10 条片段与全部键盘操作都完整可用。Pro（一次性买断，无订阅）增加四项：多选合并粘贴、不限量片段库、应用锁（触控 ID / 密码）与不限量水印导出。</p>
 
 <h2>KeptClip 需要特殊权限吗？</h2>
-<p>不需要。KeptClip 无需辅助功能、输入监控或完全磁盘访问权限。它读取剪贴板的方式和普通粘贴相同，且任何内容都不会上传。</p>
+<p>不需要。KeptClip 无需辅助功能、输入监控或完全磁盘访问权限。它读取剪贴板的方式和普通粘贴相同，且任何内容都不会上传。只有可选的截图编辑器（⌥A）会请求屏幕录制权限——在 设置 → 启用截图功能 中打开即可；剪贴板历史本身无需任何授权。</p>
+
+<h2>如何截图？</h2>
+<p>在 设置 → 启用截图功能 打开开关，并在系统弹窗中允许屏幕录制，然后按 <kbd>⌥A</kbd>。框选区域后可加标注、用马赛克或模糊遮住敏感内容，再复制或导出；滚动模式可拼接长截图。所有处理都在本机完成。免费版每天可导出 3 次水印图片。</p>
 
 <h2>如何删除我的数据？</h2>
 <p>单条删除用 <kbd>⌘⌫</kbd> 或悬停 ✕ 按钮；全部清空在 设置 → 存储。删除应用即可彻底移除所有数据——所有内容都保存在本地。</p>
@@ -111,8 +118,9 @@
   <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>移动选中项</td></tr>
   <tr><td><kbd>↩</kbd></td><td>复制并关闭面板</td></tr>
   <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>直达复制第 N 条</td></tr>
-  <tr><td><kbd>空格</kbd></td><td>QuickLook 预览（Pro）</td></tr>
-  <tr><td>按住图片条目</td><td>放大查看——长截图上下滚动，横幅左右滚动（Pro）</td></tr>
+  <tr><td><kbd>空格</kbd></td><td>QuickLook 预览</td></tr>
+  <tr><td><kbd>⌥A</kbd></td><td>截屏（需先在 设置 → 启用截图功能 打开）</td></tr>
+  <tr><td>按住图片条目</td><td>放大查看——长截图上下滚动，横幅左右滚动</td></tr>
   <tr><td><kbd>⌘</kbd> + 点击</td><td>多选若干条</td></tr>
   <tr><td><kbd>↩</kbd>（多选时）</td><td>合并所选并复制（Pro）</td></tr>
   <tr><td><kbd>⌘P</kbd></td><td>固定 / 取消固定选中项</td></tr>
@@ -141,10 +149,13 @@
 <p>KeptClipはクレジットカード番号、秘密鍵、APIトークン、身分証明書番号と思われる内容を保存しません — 履歴にあってもリスクだからです。発生するとメニューバーのアイコンが一瞬シールドに変わり、設定 → プライバシー にスキップされた件数が表示されます。</p>
 
 <h2>無料版とProの違いは？</h2>
-<p>無料版は最新50件を、完全な検索・キーボード操作つきで保持します。Pro（買い切り、サブスク無し）は固定の件数上限を撤廃し、複数選択統合ペースト、インラインプレビュー、App Lock（Touch ID / パスワード）を解放します。</p>
+<p>無料版は履歴に固定上限がなく、検索（スクリーンショット内のテキスト検索を含む）、インラインプレビュー、画像のトリミングと文字抽出、⌥A のスクリーンショット編集（注釈・モザイク/ぼかし・スクロール撮影）、1 日 3 回の透かし書き出し、10 件のスニペット、キーボード操作がすべて利用できます。Pro（買い切り、サブスク無し）は4つを追加します：複数選択のまとめコピー、スニペット無制限、App Lock（Touch ID / パスワード）、透かし書き出し無制限。</p>
 
 <h2>特別な権限は必要？</h2>
-<p>いいえ。アクセシビリティ、入力監視、フルディスクアクセスなしで動作します。クリップボードの読み取りは通常のペースト操作と同じで、アップロードは一切ありません。</p>
+<p>いいえ。アクセシビリティ、入力監視、フルディスクアクセスなしで動作します。クリップボードの読み取りは通常のペースト操作と同じで、アップロードは一切ありません。画面収録を求めるのは任意のスクリーンショット編集（⌥A）だけです — 設定でスクリーンショットを有効にすると使えます。履歴機能に権限は不要です。</p>
+
+<h2>スクリーンショットはどう撮る？</h2>
+<p>設定でスクリーンショットを有効にし、macOS の確認ダイアログで画面収録を許可してから <kbd>⌥A</kbd> を押します。範囲を選んで注釈を付け、モザイクやぼかしで機密部分を隠してからコピーまたは書き出しへ。スクロール撮影で長いページもつなげます。処理はすべて端末内で完結します。無料版の透かし書き出しは 1 日 3 回までです。</p>
 
 <h2>データの削除方法は？</h2>
 <p>個別の削除は <kbd>⌘⌫</kbd> またはホバー時の ✕ ボタン。全部は設定 → ストレージから消去します。アプリを削除すればすべてのデータも削除されます — すべてローカル保存だからです。</p>
@@ -159,8 +170,9 @@
   <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>選択を移動</td></tr>
   <tr><td><kbd>↩</kbd></td><td>コピーしてパネルを閉じる</td></tr>
   <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>N番目の項目を直接コピー</td></tr>
-  <tr><td><kbd>Space</kbd></td><td>QuickLookプレビュー（Pro）</td></tr>
-  <tr><td>画像行を長押し</td><td>拡大表示 — 縦長スクリーンショットは上下、横長バナーは左右にスクロール（Pro）</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>QuickLookプレビュー</td></tr>
+  <tr><td><kbd>⌥A</kbd></td><td>スクリーンショット撮影（設定 → スクリーンショットを有効にする）</td></tr>
+  <tr><td>画像行を長押し</td><td>拡大表示 — 縦長スクリーンショットは上下、横長バナーは左右にスクロール</td></tr>
   <tr><td><kbd>⌘</kbd> + クリック</td><td>複数の項目を選択</td></tr>
   <tr><td><kbd>↩</kbd>（選択中）</td><td>選択した項目を統合してコピー（Pro）</td></tr>
   <tr><td><kbd>⌘P</kbd></td><td>ピン留め / 解除</td></tr>
@@ -189,10 +201,13 @@
 <p>KeptClip은 신용카드 번호, 개인 키, API 토큰, 신분증 번호로 보이는 내용을 저장하지 않습니다 — 기록에 남아 있는 것 자체가 위험이기 때문입니다. 발생하면 메뉴 막대 아이콘이 잠시 방패로 바뀌고, 설정 → 프라이버시에서 건너뛴 횟수를 볼 수 있습니다.</p>
 
 <h2>무료 버전과 Pro의 차이는?</h2>
-<p>무료 버전은 최근 50개를 전체 검색·키보드 흐름과 함께 유지합니다. Pro(일회성 구매, 구독 없음)는 고정 개수 한도를 제거하고 다중 선택 병합 붙여넣기, 인라인 미리보기, 앱 잠금(Touch ID / 암호)을 잠금 해제합니다.</p>
+<p>무료 버전은 기록 개수에 제한이 없으며, 검색(스크린샷 속 텍스트 검색 포함), 인라인 미리보기, 이미지 자르기와 글자 추출, ⌥A 스크린샷 편집기(주석·모자이크/흐림·스크롤 캡처), 하루 3회 워터마크 내보내기, 스니펫 10개, 키보드 흐름을 모두 제공합니다. Pro(일회성 구매, 구독 없음)는 네 가지를 추가합니다: 다중 선택 병합 붙여넣기, 스니펫 무제한, 앱 잠금(Touch ID / 암호), 워터마크 무제한 내보내기.</p>
 
 <h2>특별한 권한이 필요한가요?</h2>
-<p>아니요. 손쉬운 사용, 입력 모니터링, 전체 디스크 접근 없이 동작합니다. 클립보드 읽기 방식은 일반 붙여넣기와 같으며, 업로드는 전혀 없습니다.</p>
+<p>아니요. 손쉬운 사용, 입력 모니터링, 전체 디스크 접근 없이 동작합니다. 클립보드 읽기 방식은 일반 붙여넣기와 같으며, 업로드는 전혀 없습니다. 화면 녹화를 요청하는 기능은 선택형 스크린샷 편집기(⌥A)뿐이며, 설정에서 스크린샷을 켜면 사용할 수 있습니다. 기록 기능에는 권한이 필요 없습니다.</p>
+
+<h2>스크린샷은 어떻게 찍나요?</h2>
+<p>설정에서 스크린샷을 켜고 macOS 확인 창에서 화면 녹화를 허용한 뒤 <kbd>⌥A</kbd>를 누릅니다. 영역을 선택해 주석을 달고, 모자이크나 흐림으로 민감한 부분을 가린 다음 복사하거나 내보냅니다. 스크롤 캡처로 긴 페이지도 이어 붙일 수 있습니다. 모든 처리는 기기 안에서 이루어지며, 무료 버전의 워터마크 내보내기는 하루 3회입니다.</p>
 
 <h2>데이터를 삭제하는 방법은?</h2>
 <p>개별 삭제는 <kbd>⌘⌫</kbd> 또는 마우스 올림 시 ✕ 버튼. 전체는 설정 → 저장 공간에서 지웁니다. 앱을 삭제하면 모든 데이터도 삭제됩니다 — 모두 로컬에 저장되기 때문입니다.</p>
@@ -207,8 +222,9 @@
   <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>선택 이동</td></tr>
   <tr><td><kbd>↩</kbd></td><td>복사하고 패널 닫기</td></tr>
   <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>N번째 항목 바로 복사</td></tr>
-  <tr><td><kbd>Space</kbd></td><td>QuickLook 미리보기 (Pro)</td></tr>
-  <tr><td>이미지 행 길게 누르기</td><td>확대 보기 — 세로 스크린샷은 위아래, 가로 배너는 좌우로 스크롤 (Pro)</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>QuickLook 미리보기</td></tr>
+  <tr><td><kbd>⌥A</kbd></td><td>스크린샷 캡처 (설정 → 스크린샷 사용)</td></tr>
+  <tr><td>이미지 행 길게 누르기</td><td>확대 보기 — 세로 스크린샷은 위아래, 가로 배너는 좌우로 스크롤</td></tr>
   <tr><td><kbd>⌘</kbd> + 클릭</td><td>여러 항목 선택</td></tr>
   <tr><td><kbd>↩</kbd>(선택 중)</td><td>선택한 항목 병합 후 복사 (Pro)</td></tr>
   <tr><td><kbd>⌘P</kbd></td><td>고정 / 고정 해제</td></tr>
