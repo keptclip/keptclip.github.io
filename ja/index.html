@@ -123,6 +123,13 @@
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:820px;margin:0 auto}
   @media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.grid{grid-template-columns:1fr}}
+
+  /* ---- 截屏与水印展示 ---- */
+  .shots{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+  .shot{margin:0;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{padding:11px 15px;font-size:12.5px;line-height:1.5;color:var(--muted);background:rgba(255,255,255,.02);border-top:1px solid var(--border)}
+  .shot.small{max-width:720px;width:100%;margin:0 auto}
   .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;transition:transform .25s,border-color .25s}
   .card:hover{transform:translateY(-3px);border-color:rgba(59,130,246,.45)}
   .card .fic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;margin-bottom:16px;color:#e9e9f2}
@@ -292,6 +299,27 @@
     <div class="card"><div class="fic" style="background:rgba(96,165,250,.16)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5V6a2 2 0 0 1 2-2h2.5"/><path d="M20 15.5V18a2 2 0 0 1-2 2h-2.5"/><path d="M4 15.5V18a2 2 0 0 0 2 2h2.5"/><path d="M20 8.5V6a2 2 0 0 0-2-2h-2.5"/><circle cx="12" cy="12" r="2.6"/></svg></div><h3><span>スクリーンショット編集</span><span class="tag free">無料</span></h3><p>⌥A で範囲を選び、注釈を付け、モザイクやぼかしで機密部分を隠せます。スクロール撮影で長いページもつなげます。OCR と書き出しは Mac 内で完結。</p></div>
     <div class="card"><div class="fic" style="background:rgba(56,189,248,.16)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c3.6 3.4 6.4 6 6.4 9.1a6.4 6.4 0 1 1-12.8 0c0-3.1 2.8-5.7 6.4-9.1z"/><path d="M8.6 13.6h6.8"/><path d="M9.6 16.4h4.8"/></svg></div><h3><span>エリア透かし</span><span class="tag free">無料</span></h3><p>書き出しにタイル状または隅の透かしを焼き込み。任意の文言や動的変数に対応し、ピクセルに描画されるため後から外せません。無料版は 1 日 3 回まで。</p></div>
     <div class="card"><div class="fic" style="background:rgba(255,255,255,.07)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="5" rx="1.6"/><path d="M4 12.5h16"/><path d="M4 17h10"/></svg></div><h3><span>スニペットライブラリ</span><span class="tag free">無料</span></h3><p>毎日使う文面——返信、プロンプト、住所——を保存してワンキーで挿入。無料版は 10 件まで。</p></div>
+  </div>
+</section>
+
+<section id="shots" class="wrap reveal">
+  <h2>スクリーンショット編集と透かし</h2>
+  <p class="sec-sub">⌥A で範囲を選び、注釈とマスキングを加えて、透かしを焼き込んで書き出します。</p>
+  <div class="shots">
+    <figure class="shot">
+      <picture>
+        <source type="image/webp" data-shot-webp="editor" srcset="/assets/screenshot/editor-ja.webp">
+        <img data-shot-img="editor" src="/assets/screenshot/editor-ja.png" width="1600" height="720" loading="lazy" decoding="async" alt="KeptClip のスクリーンショット編集画面：透かし入りの選択範囲と注釈ツールバー">
+      </picture>
+      <figcaption>範囲を選んで注釈を付け、モザイクやぼかしで機密部分を隠し、タイル状の透かしを重ねて書き出します。処理はすべて端末内で完結します。</figcaption>
+    </figure>
+    <figure class="shot small">
+      <picture>
+        <source type="image/webp" data-shot-webp="toolbar" srcset="/assets/screenshot/toolbar-ja.webp">
+        <img data-shot-img="toolbar" src="/assets/screenshot/toolbar-ja.png" width="1600" height="219" loading="lazy" decoding="async" alt="KeptClip のスクリーンショットツールバー：図形・矢印・ブラシ・蛍光ペン・モザイク・テキスト・透かし・マスキング・スクロール撮影">
+      </picture>
+      <figcaption>ツールバー：図形、矢印、ブラシ、蛍光ペン、マスキング、テキスト、スクロール撮影、透かし。</figcaption>
+    </figure>
   </div>
 </section>
 
